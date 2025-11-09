@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>youtube</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <nav class="flex p-2 justify-between bg-emerald-600 fixed top-0 left-0 w-full shadow z-50">
+    <div class="justify-self-start">
+      <img width="158" height="48" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/YouTube_2024_%28Print%29.svg/1920px-YouTube_2024_%28Print%29.svg.png" alt="Transistor" class="col-span-2 max-h-12 w-full object-contain lg:col-span-1" />
+    </div>
+    <div class="flex gap-5">
+      <a class="inline-block px-4 py-2 bg-blue-400 text-white rounded-2xl hover:bg-blue-700" href="">Login</a>
+      <a class="inline-block px-4 py-2 bg-blue-400 text-white rounded-2xl hover:bg-blue-700" href="">Register</a>
+      <a class="inline-block px-4 py-2 bg-blue-400 text-white rounded-2xl hover:bg-blue-700" href="">About</a>
+    </div>
+  </nav>
+  <div class="pt-16 flex items-center justify-center min-h-screen">
+    <form class="border bg-blue-50 p-25 rounded-2xl shadow-black shadow-2xs">
+      <label for="fname">First name:</label>
+      <input class="border rounded mx-2" type="text" id="fname" name="fname"><br><br>
+      <label for="lname">Last name:</label>
+      <input class="border rounded mx-2" type="text" id="lname" name="lname"><br><br>
+      <input class="inline-block px-4 py-2 bg-emerald-300 relative top-4" type="submit" value="Submit">
+    </form>
+  </div>
+  <footer class="fixed bottom-1 ">test</footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
